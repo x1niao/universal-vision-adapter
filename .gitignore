@@ -1,0 +1,17 @@
+# 大体积二进制不入库：源码安装时由 bootstrap.js 自动内嵌，或用户自行放置
+runtime/node.exe
+runtime/node
+runtime/
+
+# 分发包由本地脚本生成，不入库
+*.zip
+*.exe
+
+# 测试用图片（bootstrap 有内嵌 base64 兜底）
+test-image.png
+
+# 编辑器 / 系统
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
